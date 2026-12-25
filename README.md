@@ -2,7 +2,8 @@
 
 </div>
 
-<img width="1584" height="396" alt="linkedin-banner" src="https://github.com/user-attachments/assets/41c4f790-1e83-475e-9a15-9c68f311796c" />
+<img width="1584" height="396" alt="linkedin-banner1" src="https://github.com/user-attachments/assets/c1d3e71b-9fc8-4f4d-95fa-cee0c7526ddd" />
+
 
 <h1 align="lefight">Hi, I'm x-wolf <img width="30" height="30" alt="4522200" src="https://github.com/user-attachments/assets/516d6f1a-7e47-4a5d-b1a4-6b8e732d1b69" />
 </h1>

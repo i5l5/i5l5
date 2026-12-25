@@ -1,5 +1,4 @@
 
-
 </div>
 
 <img width="1584" height="396" alt="linkedin-banner1" src="https://github.com/user-attachments/assets/c1d3e71b-9fc8-4f4d-95fa-cee0c7526ddd" />
@@ -15,20 +14,7 @@
 <!-- Contribution Snake -->
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-    />
-  </picture>
+<img width="880" height="192" alt="github-user-contribution (1)" src="https://github.com/user-attachments/assets/5d37d001-5376-4f92-bbd5-d1204f462bd5" />
 </p>
 
 <p align="center">
